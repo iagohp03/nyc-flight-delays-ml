@@ -34,6 +34,5 @@ Trabajo de Fin de Máster (Máster en Inteligencia Artificial, IMF Smart Educati
 
 ## Autoría
 - **Autor:** Iago Hermida Paz
-- **Tutor:** Juan Manuel Moreno Lamparero
 - **Titulación:** Trabajo de Fin de Máster — Máster en Inteligencia Artificial (IMF Smart Education)
 - **Fecha:** 17/10/2026
