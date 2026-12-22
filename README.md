@@ -2,7 +2,7 @@
 
 Trabajo de Fin de Máster (Máster en Inteligencia Artificial, IMF Smart Education) orientado a anticipar retrasos en salidas comerciales (>15 min, criterio FAA/Eurocontrol) e identificar sus principales drivers operacionales a partir del dataset `nycflights.csv` (32.735 vuelos de JFK, LGA y EWR en 2013).
 
-## Resumen ejecutivo
+## Resumen
 - **Problema:** Clasificación binaria (`is_delayed`, retraso en salida > 15 min) con desbalanceo notable (**21.66%** retrasados / **78.34%** a tiempo).
 - **Modelo final:** **XGBoost** optimizado con `GridSearchCV` (3-fold stratified) y ponderación de clase (`scale_pos_weight = 3.618`).
 - **Resultados en test (N = 6.547):** **ROC-AUC 0.8112**, **F1-Score 0.5503**, **Recall 0.6481** (919/1.418 retrasos detectados), **Precision 0.4781**, **Accuracy 0.7706**.
