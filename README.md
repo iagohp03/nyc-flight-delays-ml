@@ -31,3 +31,9 @@ Trabajo de Fin de Máster (Máster en Inteligencia Artificial, IMF Smart Educati
 ## Preprocesamiento y prevención de *data leakage*
 - Se excluyeron variables posteriores al despegue o sin señal predictiva (`year`, `dep_delay`, `arr_time`, `arr_delay`, `dep_time`, `tailnum`, `flight`).
 - Codificación *One-Hot* sobre `carrier`, `origin` y `dest` (124 columnas resultantes) y partición estratificada **80/20** (`26.188` train / `6.547` test).
+
+## Autoría
+- **Autor:** Iago Hermida Paz
+- **Tutor:** Juan Manuel Moreno Lamparero
+- **Titulación:** Trabajo de Fin de Máster — Máster en Inteligencia Artificial (IMF Smart Education)
+- **Fecha:** 17/10/2026
