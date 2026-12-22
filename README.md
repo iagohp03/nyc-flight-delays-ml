@@ -31,11 +31,3 @@ Trabajo de Fin de Máster (Máster en Inteligencia Artificial, IMF Smart Educati
 ## Preprocesamiento y prevención de *data leakage*
 - Se excluyeron variables posteriores al despegue o sin señal predictiva (`year`, `dep_delay`, `arr_time`, `arr_delay`, `dep_time`, `tailnum`, `flight`).
 - Codificación *One-Hot* sobre `carrier`, `origin` y `dest` (124 columnas resultantes) y partición estratificada **80/20** (`26.188` train / `6.547` test).
-
-## Estructura del repositorio
-```text
-├── notebooks/          # Notebook principal (.ipynb) limpio y con salidas verificadas
-├── reports/            # Exportación HTML de referencia y figuras (EDA, matriz, feature importance)
-├── docs/               # Memoria del TFM (PDF)
-├── requirements.txt    # Dependencias (pandas, numpy, scikit-learn, xgboost, matplotlib, seaborn)
-└── README.md
